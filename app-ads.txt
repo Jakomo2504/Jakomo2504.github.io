@@ -1,0 +1,2 @@
+# Nach dem Anlegen des AdMob-Kontos ersetzen durch die Zeile, die AdMob anzeigt, z. B.:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
